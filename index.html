@@ -823,6 +823,18 @@ body{background:var(--bg)}header.site-header{background:rgba(11,13,12,.91);borde
 </style>
 <style>.hero-actions .hero-cv{border-color:var(--lime);color:var(--lime);min-height:44px}.hero-actions .hero-cv:hover{background:var(--lime);color:#101010}.hero-actions .hero-cv:focus-visible{outline:2px solid var(--lime);outline-offset:4px}@media(max-width:480px){.hero-actions .hero-cv{flex-basis:auto;min-width:108px}}</style><style>.mobile-nav ul a.mobile-booking-link{color:var(--lime);font-weight:800}.booking-dialog{width:min(1000px,calc(100% - 32px));max-height:92dvh;padding:0;background:#101210;color:#f4f1ea;border:1px solid #454a3b;border-radius:16px;overflow:auto}.booking-dialog::backdrop{background:#000b;backdrop-filter:blur(5px)}.booking-dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #34372c}.booking-dialog-head h2{font:700 1.15rem var(--font-display);margin:0}.booking-dialog-head small{color:var(--lime);font-family:var(--font-mono)}.booking-dialog-close{border:1px solid #4e5146;border-radius:50%;width:44px;height:44px;background:#171a15;color:white;font-size:26px;flex:none;cursor:pointer}.booking-dialog-frame{height:min(720px,72dvh);min-height:440px;background:#fff;overflow:hidden}.booking-dialog-foot{padding:12px 20px;text-align:center;font-size:.8rem}.booking-dialog-foot a{color:var(--lime);text-decoration:underline}@media(max-width:820px){.booking-dialog{width:100%;max-width:100%;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0}.booking-dialog[open]{display:flex;flex-direction:column}.booking-dialog-head{padding:10px 14px}.booking-dialog-frame{flex:1;min-height:0;height:auto}.booking-dialog-foot{padding:10px 12px max(10px,env(safe-area-inset-bottom))}}@media(min-width:821px) and (max-width:1200px){.nav-links{gap:12px;font-size:.76rem}.nav-links .nav-cta{padding:9px 12px;white-space:nowrap}}</style></head>
 
+<style id="resume-bubble-styles">
+.resume-bubble{position:fixed;right:24px;bottom:100px;bottom:calc(100px + env(safe-area-inset-bottom,0px));z-index:90;isolation:isolate;display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:7px 16px 7px 8px;border-radius:999px;border:1px solid rgba(200,241,105,.65);background:linear-gradient(135deg,#252b20 0%,#10120f 72%);color:#e6ffc1;box-shadow:0 12px 32px #0008,inset 0 1px 1px #ffffff26,0 0 18px #c8f16920;text-decoration:none;font:700 13px/1.1 var(--font-body,Arial,sans-serif);letter-spacing:.01em;animation:resume-bob 4.2s ease-in-out infinite;transition:box-shadow .25s ease,border-color .25s ease,background .25s ease}
+.resume-bubble::before{content:"";position:absolute;inset:-5px;border-radius:inherit;border:1px solid rgba(200,241,105,.25);pointer-events:none;animation:resume-ripple 4.2s ease-out infinite;z-index:-1}
+.resume-bubble-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;color:#101010;background:radial-gradient(circle at 30% 22%,#eeffd0,#c8f169 55%,#87ad35);box-shadow:inset 0 1px 2px #fff8,0 4px 12px #c8f16935;flex-shrink:0}
+.resume-bubble-icon svg{width:20px;height:20px}
+.resume-bubble:hover,.resume-bubble:focus-visible{animation-play-state:paused;border-color:#e6ffc1;box-shadow:0 12px 36px #000b,0 0 22px #c8f16955;color:#fff}
+.resume-bubble:focus-visible{outline:2px solid #e6ffc1;outline-offset:5px}
+@keyframes resume-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes resume-ripple{0%,35%{opacity:.1;transform:scale(1)}65%{opacity:.65;transform:scale(1.035)}100%{opacity:0;transform:scale(1.12)}}
+@media(max-width:760px){.resume-bubble{right:18px;bottom:84px;bottom:calc(84px + env(safe-area-inset-bottom,0px));min-height:48px;padding:6px 13px 6px 6px;font-size:12px}.resume-bubble-icon{width:34px;height:34px}}
+@media(prefers-reduced-motion:reduce){.resume-bubble,.resume-bubble::before{animation:none!important;transition:none!important}}
+</style>
 <body>
 <div class="motion-progress" id="pageMotionProgress" aria-hidden="true"></div>
 <a class="skip-link" href="#home">Skip to content</a>
@@ -1409,6 +1421,7 @@ body{background:var(--bg)}header.site-header{background:rgba(11,13,12,.91);borde
 
 </main><div class="mobile-conversion" aria-label="Quick contact"><a href="https://calendly.com/digitalpramik/free-consultation-call" target="_blank" rel="noopener">Book free call ↗</a><a href="#contact">Start a project</a></div>>
 
+<a class="resume-bubble" href="resume.html" aria-label="View resume"><span class="resume-bubble-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span><span>Resume</span></a>
 <a class="wa-float" href="https://wa.me/9779803812716?text=Hi%20Pramik%2C%20I%27d%20like%20to%20talk%20about%20a%20project" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.9 11.9 0 0 0 12.05 0C5.43 0 .05 5.38.05 12c0 2.11.55 4.17 1.6 5.99L0 24l6.16-1.62a11.93 11.93 0 0 0 5.88 1.5h.01c6.62 0 12-5.38 12-12 0-3.2-1.25-6.22-3.53-8.4z"/></svg>
 </a>
@@ -1879,7 +1892,7 @@ body{background:var(--bg)}header.site-header{background:rgba(11,13,12,.91);borde
 (function(){
 const overlay=document.getElementById('cvTransition');let timer=null,pending=false;
 window.addEventListener('pageshow',()=>{clearTimeout(timer);pending=false;overlay.classList.remove('is-active');overlay.setAttribute('aria-hidden','true')});
-document.addEventListener('click',e=>{const a=e.target.closest?.('a[href="cv.html"]');if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||matchMedia('(prefers-reduced-motion: reduce)').matches)return;e.preventDefault();if(pending)return;pending=true;overlay.setAttribute('aria-hidden','false');overlay.classList.add('is-active');timer=setTimeout(()=>location.assign(a.href),500)});
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[href="cv.html"],a[href="resume.html"]');if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||matchMedia('(prefers-reduced-motion: reduce)').matches)return;e.preventDefault();if(pending)return;pending=true;overlay.querySelector('.cv-transition-label').textContent=a.getAttribute('href')==='resume.html'?'Opening resume':'Opening curriculum vitae';overlay.setAttribute('aria-hidden','false');overlay.classList.add('is-active');timer=setTimeout(()=>location.assign(a.href),500)});
 })();
 </script>
 
