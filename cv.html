@@ -287,7 +287,10 @@ fbq('track', 'PageView');
   .cert-meta{margin:5px 0 !important;font-size:11px !important;color:var(--accent-ink) !important}
   .cv-certifications{break-inside:auto;page-break-inside:auto}
   .cv-certifications .cv-section-title{break-after:avoid;page-break-after:avoid}
+
+@media print { .analytics-preference { display: none; } }
 </style>
+<script src="/assets/analytics.js" defer></script>
 </head>
 <body>
 <!-- Meta Pixel noscript fallback -->
@@ -523,5 +526,6 @@ src="https://www.facebook.com/tr?id=2180993442498247&ev=PageView&noscript=1"
 
 </article>
 
+<div style="text-align:center;padding:1rem" class="analytics-preference"><button type="button" data-analytics-consent hidden>Allow Google Analytics</button></div>
 </body>
 </html>
