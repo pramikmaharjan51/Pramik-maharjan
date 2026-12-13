@@ -60,14 +60,51 @@ function image(article, className, lazy = false) {
     width="${article.image.width}" height="${article.image.height}"${lazy ? ' loading="lazy"' : ''} decoding="async">`;
 }
 
+function inline(value) {
+  const text = String(value);
+  let result = '';
+  let end = 0;
+  for (const match of text.matchAll(/\*\*([^*]+)\*\*|\[([^\]]+)\]\(([^)]+)\)/g)) {
+    const [syntax, emphasis, label, href] = match;
+    result += html(text.slice(end, match.index));
+    if (emphasis) {
+      result += `<strong>${html(emphasis)}</strong>`;
+    } else if (validUrl(href)) {
+      result += `<a href="${html(href)}">${html(label)}</a>`;
+    } else {
+      result += html(syntax);
+    }
+    end = match.index + syntax.length;
+  }
+  return result + html(text.slice(end));
+}
+
 function textBlock(block) {
   if (block.heading) {
     const tag = block.level === 3 ? 'h3' : 'h2';
-    return `<${tag}>${html(block.heading)}</${tag}>`;
+    return `<${tag}>${inline(block.heading)}</${tag}>`;
   }
-  if (block.items) return `<ul>${block.items.map((item) => `<li>${html(item)}</li>`).join('')}</ul>`;
+  if (block.items) return `<ul>${block.items.map((item) => `<li>${inline(item)}</li>`).join('')}</ul>`;
   if (block.link) return `<p><a href="${html(block.link.href)}">${html(block.link.label)}</a></p>`;
-  return `<p>${html(block.text)}</p>`;
+  if (block.table) {
+    const { headers, rows } = block.table;
+    const headings = headers.map((cell) => `<th scope="col">${inline(cell)}</th>`).join('');
+    const records = rows.map((row) => `<tr>${row.map((cell, index) => index === 0
+      ? `<th scope="row">${inline(cell)}</th>`
+      : `<td>${inline(cell)}</td>`).join('')}</tr>`).join('');
+    return `<div class="table-scroll" tabindex="0" role="region" aria-label="${html(headers[0])} comparison">
+      <table><thead><tr>${headings}</tr></thead><tbody>${records}</tbody></table>
+    </div>`;
+  }
+  return `<p>${inline(block.text)}</p>`;
+}
+
+function validTable(table) {
+  return Array.isArray(table?.headers) && table.headers.length > 0 &&
+    table.headers.every((value) => typeof value === 'string' && value.trim()) &&
+    Array.isArray(table.rows) && table.rows.length > 0 &&
+    table.rows.every((row) => Array.isArray(row) && row.length === table.headers.length &&
+      row.every((value) => typeof value === 'string'));
 }
 
 function validUrl(value) {
@@ -92,7 +129,7 @@ for (const article of articles) {
   }
   if (!Array.isArray(body) || !body.length || body.some((block) =>
     !block || !(block.heading || block.text ||
-      (Array.isArray(block.items) && block.items.length) ||
+      (Array.isArray(block.items) && block.items.length) || validTable(block.table) ||
       (block.link?.label && validUrl(block.link.href))))) {
     throw new Error(`${slug}: provide valid article content blocks`);
   }

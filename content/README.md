@@ -11,6 +11,6 @@ Each entry uses these fields:
 | `author`, `published` | Author name and real publication date in `YYYY-MM-DD` format. |
 | `seoTitle`, `seoDescription` | Optional search metadata. Defaults use the article title and summary. |
 | `image` | Optional `src`, `alt`, `width`, and `height`. Put site images in `assets/` and use an absolute site path such as `/assets/article-image.webp`. |
-| `body` | Ordered blocks using `{"text":"…"}`, `{"heading":"…","level":2}` (or level 3), `{"items":["…"]}`, or `{"link":{"href":"/#contact","label":"…"}}`. |
+| `body` | Ordered blocks using `{"text":"…"}`, `{"heading":"…","level":2}` (or level 3), `{"items":["…"]}`, `{"link":{"href":"/#contact","label":"…"}}`, or `{"table":{"headers":["…"],"rows":[["…"]]}}`. Text supports `**bold**` and `[label](/path)`. |
 
 Run `node scripts/build-blog.mjs && node scripts/generate-sitemap.mjs` to preview the generated pages and sitemap. Vercel runs these steps automatically. The listing links to `/blog/<slug>`, which is also the article's canonical and sitemap URL. Commit the content source and featured images. The site build produces the HTML.

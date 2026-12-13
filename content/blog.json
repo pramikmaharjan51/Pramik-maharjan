@@ -1,1 +1,195 @@
-[]
+[
+  {
+    "slug": "website-development-in-nepal",
+    "title": "Website Development in Nepal: A Practical Guide for Small Businesses",
+    "description": "A guide for small businesses in Nepal on choosing a website, comparing development quotes, and turning more visitors into inquiries.",
+    "author": "Pramik Maharjan",
+    "published": "2026-12-13",
+    "seoTitle": "Website Development in Nepal | Small Business Guide",
+    "seoDescription": "Planning website development in Nepal? Compare website types, understand what affects the cost, and learn what to ask before hiring a developer.",
+    "body": [
+      {
+        "text": "A customer finds your business on Instagram, then searches for your website to check your prices, see your work, or ask for a quote. If they can’t find those answers quickly, you’ve made their next step harder. A well-planned website puts that information in one place and gives customers a clear way to act."
+      },
+      {
+        "text": "If you’re exploring **website development in Nepal**, start with one question: what should a visitor be able to do after landing on your site? The answer helps you decide what to build, what to budget for, and what can wait."
+      },
+      {
+        "heading": "Define the job your website needs to do",
+        "level": 2
+      },
+      {
+        "text": "Choose one primary action that supports your business goal. That could be booking an appointment, requesting an estimate, buying a product, or contacting your sales team."
+      },
+      {
+        "table": {
+          "headers": [
+            "Business type",
+            "What visitors need to know",
+            "Primary action"
+          ],
+          "rows": [
+            [
+              "Salon or barbershop",
+              "Services, prices, opening hours, and location",
+              "Book an appointment"
+            ],
+            [
+              "Event venue",
+              "Capacity, photos, packages, and date availability",
+              "Ask about a date"
+            ],
+            [
+              "Professional services firm",
+              "Services, past work, and how engagements begin",
+              "Request a consultation"
+            ],
+            [
+              "Online shop",
+              "Product details, payment options, and delivery terms",
+              "Place an order"
+            ],
+            [
+              "Nepal-based company serving international clients",
+              "Portfolio, service scope, working hours, and how you collaborate remotely",
+              "Request a project quote"
+            ]
+          ]
+        }
+      },
+      {
+        "text": "Imagine you run an event venue in Kathmandu. A visitor sends “Is this available?” on WhatsApp, but your team still needs to ask for the event date, guest count, and type of event. A short inquiry form that collects those three details gives your team enough information to send a more useful first reply. You can still offer WhatsApp as a quick way to get in touch."
+      },
+      {
+        "heading": "Choose the right type of website",
+        "level": 2
+      },
+      {
+        "heading": "One-page website or landing page",
+        "level": 3
+      },
+      {
+        "text": "A one-page site can work well if you offer one main service or want a focused page for an ad campaign. It can cover your offer, examples of your work, common questions, and a single call to action. A new consulting business, for example, could start with one page that explains the consultation and lets visitors request a call."
+      },
+      {
+        "heading": "Multi-page business website",
+        "level": 3
+      },
+      {
+        "text": "A multi-page site makes sense when you sell several services or serve different customer groups. A dedicated service page gives you room to explain what’s included, show relevant examples, and answer questions specific to that service. A website with separate pages for web design and ongoing maintenance can address two different buying decisions without crowding the homepage."
+      },
+      {
+        "heading": "E-commerce website",
+        "level": 3
+      },
+      {
+        "text": "If you want customers to order online, scope the checkout alongside the design. Decide how you’ll handle payment, stock, delivery fees, order confirmations, and returns. If your team currently confirms every order by phone because stock changes frequently, a catalog with an inquiry option may be a better first release. You can add checkout once your inventory and fulfillment process can support it."
+      },
+      {
+        "heading": "What affects the cost of website development in Nepal?",
+        "level": 2
+      },
+      {
+        "text": "The cost depends on the work included. A brochure website with ready-to-use photos and copy is a different project from an online store that needs product setup, payment integration, and staff training."
+      },
+      {
+        "text": "When comparing quotes, check whether each one includes the same deliverables:"
+      },
+      {
+        "items": [
+          "**Pages and content.** How many pages are included, and who writes, edits, and uploads the copy and images?",
+          "**Features and integrations.** Does the quote cover inquiry forms, booking tools, payments, multilingual pages, or CRM connections?",
+          "**Hosting and ownership.** Who controls the domain, hosting, website files, and accounts after launch?",
+          "**Testing and support.** Who tests the mobile layout and form delivery? What fixes, updates, or maintenance are covered after launch?"
+        ]
+      },
+      {
+        "text": "Ask for a written scope with an upfront price and any recurring fees. If two quotes look very different, compare what each developer will deliver before deciding which one offers better value."
+      },
+      {
+        "heading": "Build for mobile visitors and search from the start",
+        "level": 2
+      },
+      {
+        "heading": "Make the next step easy on a phone",
+        "level": 3
+      },
+      {
+        "text": "Open your site on a phone and try to complete the main action yourself. Can you read the text comfortably, tap the contact button, and submit the form without zooming? If you receive inquiries by email, submit a test and check that it arrives in the right inbox. Then confirm that the visitor sees a clear success message."
+      },
+      {
+        "heading": "Give each important service a clear page",
+        "level": 3
+      },
+      {
+        "text": "A good SEO foundation starts with pages that answer specific customer questions. A service page can explain what you provide, who it’s for, where you work, and how to get started. Use a descriptive page title and heading, and link to the page from places where a visitor would naturally look for it."
+      },
+      {
+        "text": "For instance, a renovation company that offers both kitchen remodeling and office fit-outs could create a page for each service if it has distinct examples, pricing factors, and information to share. Each page then has a reason to exist and a clear audience."
+      },
+      {
+        "heading": "Write for the markets you actually serve",
+        "level": 3
+      },
+      {
+        "text": "For a Nepal-focused business, details such as your service area, phone number, and preferred contact method help visitors decide whether they can work with you. Consider Nepali content if customers regularly ask questions in Nepali and your team can keep the information current."
+      },
+      {
+        "text": "If you also serve international clients, explain what remote collaboration looks like. For a service business, useful details might include how calls are scheduled, where project updates are shared, and what clients need to provide before work begins."
+      },
+      {
+        "heading": "Connect your website to your marketing",
+        "level": 2
+      },
+      {
+        "text": "Once the website works reliably, use it to support the marketing channels that bring in customers."
+      },
+      {
+        "items": [
+          "**SEO and content marketing** can bring people to pages that answer the questions they ask before buying.",
+          "**Meta Ads and social media** can send visitors directly to the page that matches the offer they clicked.",
+          "**AI-assisted marketing** can help draft ad variations or organize content ideas. Review offers, prices, and claims before publishing.",
+          "**Lead generation and automation** can route inquiries to the right person, acknowledge receipt, and help your team follow up."
+        ]
+      },
+      {
+        "text": "If you run a Meta ad for a free consultation, send people to a page that explains the consultation and lets them request one. Track successful submissions and, where possible, which inquiries turn into booked calls. That tells you more about business results than clicks alone."
+      },
+      {
+        "heading": "Frequently asked questions",
+        "level": 2
+      },
+      {
+        "heading": "Do I need a website if I already get clients through Facebook or Instagram?",
+        "level": 3
+      },
+      {
+        "text": "It depends on how customers buy. If you repeatedly send the same service details, prices, or examples through direct messages, a website can answer those questions and give you a link to share. You can keep using social media to start conversations and send interested people to the relevant page."
+      },
+      {
+        "heading": "Can I launch with a simple website and add features later?",
+        "level": 3
+      },
+      {
+        "text": "Yes. Start with the pages and features that support your main customer action. You can add a blog, booking calendar, or online checkout when you have the content or operations to support it. Ask your developer how future pages and features would be added before choosing a platform."
+      },
+      {
+        "heading": "Will a new website rank on Google immediately?",
+        "level": 3
+      },
+      {
+        "text": "Search visibility takes time. Google needs to discover and process your pages, and rankings depend on factors such as competition and how well the page answers the search. A clear site structure, useful content, and a valid sitemap give search engines a better starting point. Treat any promise of a guaranteed ranking with skepticism."
+      },
+      {
+        "heading": "Plan your website around your next business goal",
+        "level": 2
+      },
+      {
+        "text": "Before contacting a developer, write down **who you want to attract, what you want them to do, and how your team will respond**. If you already have a site, identify the page or step where customers appear to get stuck. That gives you a concrete problem to work on, whether you need a new website, a redesign, or a focused landing page."
+      },
+      {
+        "text": "**Book a free consultation with Digital Pramik** to discuss your website, review your current online presence, and decide what to build first. [Request your consultation](https://www.pramikmaharjan.com.np/#contact)."
+      }
+    ]
+  }
+]

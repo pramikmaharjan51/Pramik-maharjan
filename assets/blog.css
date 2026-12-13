@@ -50,3 +50,16 @@ p, .byline, time { color: var(--muted); }
 .prose p, .prose li { color: var(--text); }
 .prose h2, .prose h3 { margin-top: 1.75em; }
 [data-analytics-consent] { font: inherit; color: var(--accent); background: transparent; border: 1px solid var(--border); border-radius: .45rem; padding: .35rem .7rem; cursor: pointer; }
+
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+}
+.table-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.prose table { width: 100%; min-width: 31rem; border-collapse: collapse; font-size: .94rem; }
+.prose th, .prose td { padding: .75rem; text-align: left; vertical-align: top; }
+.prose thead { background: var(--surface); }
+.prose tbody tr { border-top: 1px solid var(--border); }
+.prose tbody th { font-weight: 700; }
