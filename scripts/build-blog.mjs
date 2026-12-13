@@ -14,7 +14,7 @@ function dateMarkup(date) {
   return `<time datetime="${html(date)}">${dateLabel(date)}</time>`;
 }
 
-function page({ title, description, path, body, article = false }) {
+function page({ title, description, path, body, article = false, structuredData }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -29,7 +29,12 @@ function page({ title, description, path, body, article = false }) {
   <meta property="og:description" content="${html(description)}">
   <meta property="og:url" content="${origin}${path}">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;display=swap"></noscript>
   <link rel="stylesheet" href="/assets/blog.css">
+  ${structuredData ? `<script type="application/ld+json">${JSON.stringify(structuredData).replace(/</g, '\\u003c')}</script>` : ''}
   <script src="/assets/analytics.js" defer></script>
 </head>
 <body>
@@ -156,11 +161,24 @@ for (const article of articles) {
     ${image(article, 'article-image')}
     <div class="prose">${article.body.map(textBlock).join('\n')}</div>
   </article>`;
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: article.title,
+    description: article.seoDescription || article.description,
+    datePublished: article.published,
+    mainEntityOfPage: origin + path,
+    author: { '@type': 'Person', name: article.author },
+    inLanguage: 'en',
+  };
+  if (article.author === 'Pramik Maharjan') structuredData.author.url = origin + '/#about';
+  if (article.image) structuredData.image = new URL(article.image.src, origin).href;
+
   mkdirSync(`blog/${article.slug}`, { recursive: true });
   writeFileSync(`blog/${article.slug}/index.html`, page({
     title: article.seoTitle || `${article.title} | Digital Pramik`,
     description: article.seoDescription || article.description,
-    path, body, article: true,
+    path, body, article: true, structuredData,
   }));
 }
 
