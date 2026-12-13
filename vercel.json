@@ -1,4 +1,14 @@
 {
-  "buildCommand": "node scripts/generate-sitemap.mjs",
-  "outputDirectory": "."
+  "buildCommand": "node scripts/build-blog.mjs && node scripts/generate-sitemap.mjs",
+  "outputDirectory": ".",
+  "rewrites": [
+    {
+      "source": "/blog",
+      "destination": "/blog/index.html"
+    },
+    {
+      "source": "/blog/:slug([a-z0-9-]+)",
+      "destination": "/blog/:slug/index.html"
+    }
+  ]
 }
