@@ -58,7 +58,10 @@
         }
       },
       {
-        "text": "Imagine you run an event venue in Kathmandu. A visitor sends “Is this available?” on WhatsApp, but your team still needs to ask for the event date, guest count, and type of event. A short inquiry form that collects those three details gives your team enough information to send a more useful first reply. You can still offer WhatsApp as a quick way to get in touch."
+        "text": "Imagine you run an event venue in Kathmandu. A visitor sends “Is this available?” on WhatsApp, but your team still needs to ask for the event date, guest count, and type of event."
+      },
+      {
+        "text": "A short inquiry form that collects those three details gives your team enough information to send a more useful first reply. You can still offer WhatsApp as a quick way to get in touch."
       },
       {
         "heading": "Choose the right type of website",
@@ -76,14 +79,17 @@
         "level": 3
       },
       {
-        "text": "A multi-page site makes sense when you sell several services or serve different customer groups. A dedicated service page gives you room to explain what’s included, show relevant examples, and answer questions specific to that service. A website with separate pages for web design and ongoing maintenance can address two different buying decisions without crowding the homepage."
+        "text": "A multi-page site makes sense when you sell several services or serve different customer groups. A dedicated service page gives you room to explain what’s included, show relevant examples, and answer questions specific to that service. A website with separate pages for [web design](/#services) and ongoing maintenance can address two different buying decisions without crowding the homepage."
       },
       {
         "heading": "E-commerce website",
         "level": 3
       },
       {
-        "text": "If you want customers to order online, scope the checkout alongside the design. Decide how you’ll handle payment, stock, delivery fees, order confirmations, and returns. If your team currently confirms every order by phone because stock changes frequently, a catalog with an inquiry option may be a better first release. You can add checkout once your inventory and fulfillment process can support it."
+        "text": "If you want customers to order online, scope the checkout alongside the design. Decide how you’ll handle payment, stock, delivery fees, order confirmations, and returns."
+      },
+      {
+        "text": "If your team currently confirms every order by phone because stock changes frequently, a catalog with an inquiry option may be a better first release. You can add checkout once your inventory and fulfillment process can support it."
       },
       {
         "heading": "What affects the cost of website development in Nepal?",
@@ -115,7 +121,10 @@
         "level": 3
       },
       {
-        "text": "Open your site on a phone and try to complete the main action yourself. Can you read the text comfortably, tap the contact button, and submit the form without zooming? If you receive inquiries by email, submit a test and check that it arrives in the right inbox. Then confirm that the visitor sees a clear success message."
+        "text": "Open your site on a phone and try to complete the main action yourself. Can you read the text comfortably, tap the contact button, and submit the form without zooming?"
+      },
+      {
+        "text": "If you receive inquiries by email, submit a test and check that it arrives in the right inbox. Then confirm that the visitor sees a clear success message."
       },
       {
         "heading": "Give each important service a clear page",
@@ -178,7 +187,7 @@
         "level": 3
       },
       {
-        "text": "Search visibility takes time. Google needs to discover and process your pages, and rankings depend on factors such as competition and how well the page answers the search. A clear site structure, useful content, and a valid sitemap give search engines a better starting point. Treat any promise of a guaranteed ranking with skepticism."
+        "text": "Search visibility takes time. Google needs to [discover and process your pages](https://developers.google.com/search/docs/fundamentals/how-search-works), and rankings depend on factors such as competition and how well the page answers the search. A clear site structure, useful content, and a valid sitemap give search engines a better starting point. Treat any promise of a guaranteed ranking with skepticism."
       },
       {
         "heading": "Plan your website around your next business goal",
