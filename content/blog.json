@@ -352,5 +352,86 @@
         "text": "If the numbers look difficult, start with one product and one channel. Use the first month to learn where buyers drop out before committing to a longer package."
       }
     ]
+  },
+  {
+    "slug": "generate-quality-leads-ai-marketing",
+    "title": "How to Generate Quality Leads Using AI Marketing?",
+    "description": "Use AI to uncover customer questions, write a more specific offer and measure which inquiries become real sales conversations.",
+    "author": "Pramik Maharjan",
+    "published": "2026-12-14",
+    "seoTitle": "How to Generate Quality Leads Using AI Marketing?",
+    "seoDescription": "Use AI to uncover customer questions, write a more specific offer and measure which inquiries become real sales conversations.",
+    "body": [
+      {
+        "text": "A web designer receives two messages. One asks, “Price?” The other says, “We run a guesthouse in Pokhara and need direct booking inquiries before October.” The second message is easier to act on. The first person could be just as serious, but the ad gave them little guidance on what to share."
+      },
+      {
+        "heading": "Define a useful inquiry"
+      },
+      {
+        "text": "For the guesthouse project, a useful inquiry might identify a business, a problem the designer can solve and a realistic next step. Write those criteria down before asking AI to review anything. Keep “needs more information” separate from “outside our service area.”"
+      },
+      {
+        "heading": "Turn past conversations into better questions"
+      },
+      {
+        "text": "Take a small sample of recent inquiries. Remove names, contact details, private documents and identifying information. Summarize the questions in your own words. Try this prompt with the summaries."
+      },
+      {
+        "text": "**Prompt:** Group these inquiries by the problem the customer wants solved. For each group, list the most common unanswered question, quote the supporting words and suggest one short follow-up. Mark anything you cannot tell as unknown."
+      },
+      {
+        "text": "Check the output against the originals. If several people ask whether they can manage bookings themselves, show a short demonstration of the booking dashboard in the next ad."
+      },
+      {
+        "heading": "Give people a useful reason to reply"
+      },
+      {
+        "text": "Replace a broad invitation like “Grow your business with AI” with a specific offer. For example, “Send your guesthouse website and tell me how you take reservations. I’ll point out one step that may be costing you direct inquiries.”"
+      },
+      {
+        "text": "Ask AI to draft an English and a Nepali version. Have a fluent speaker check tone, prices and promises. Only offer a review if you have time to deliver it."
+      },
+      {
+        "heading": "Test quality against volume"
+      },
+      {
+        "table": {
+          "headers": [
+            "Illustrative outcome",
+            "Broad ad",
+            "Specific ad"
+          ],
+          "rows": [
+            [
+              "Inquiries",
+              "40",
+              "20"
+            ],
+            [
+              "Qualified inquiries",
+              "8",
+              "10"
+            ],
+            [
+              "Ad spend",
+              "NPR 4,000",
+              "NPR 4,000"
+            ],
+            [
+              "Cost per qualified inquiry",
+              "NPR 500",
+              "NPR 400"
+            ]
+          ]
+        }
+      },
+      {
+        "text": "The specific ad generated fewer messages but more useful conversations. Follow both groups through to bookings before deciding which to repeat. A few sales can change the result in a small test."
+      },
+      {
+        "text": "Keep a human responsible for follow-up. A one-word message deserves a clarifying question, especially when someone is typing on a phone."
+      }
+    ]
   }
 ]
