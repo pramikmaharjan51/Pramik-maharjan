@@ -203,5 +203,76 @@
         "text": "**Book a free consultation with Digital Pramik** to discuss your website, review your current online presence, and decide what to build first. [Request your consultation](https://www.pramikmaharjan.com.np/#contact)."
       }
     ]
+  },
+  {
+    "slug": "website-development-cost-nepal",
+    "title": "How Much Does It Cost to Build a Website in Nepal?",
+    "description": "Compare published prices for business websites in Nepal, estimate first-year costs and spot missing work before you accept a quote.",
+    "author": "Pramik Maharjan",
+    "published": "2026-12-14",
+    "seoTitle": "How Much Does It Cost to Build a Website in Nepal?",
+    "seoDescription": "Compare published prices for business websites in Nepal, estimate first-year costs and spot missing work before you accept a quote.",
+    "body": [
+      {
+        "text": "A five-page website can cost NPR 15,000 from one supplier and nearly NPR 35,000 from another. Before you choose, ask both developers to show you what happens when a customer submits an inquiry. A working booking process can matter more than the number of pages."
+      },
+      {
+        "heading": "What published packages actually include"
+      },
+      {
+        "text": "[Active Link Nepal](https://www.activelinknepal.com/pricing.html) lists a five-page option at NPR 15,000 and an option for up to twelve pages at NPR 35,000. [Alpine Root](https://alpineroot.com.np/insights/website-development-cost-nepal) lists a five-page tier at NPR 34,999. These are examples from individual suppliers. Check their current terms before budgeting."
+      },
+      {
+        "table": {
+          "headers": [
+            "Project",
+            "Ask for a demonstration of"
+          ],
+          "rows": [
+            [
+              "Service website",
+              "A mobile visitor finding prices and calling you"
+            ],
+            [
+              "Product catalogue",
+              "A staff member updating stock and photos"
+            ],
+            [
+              "Online shop",
+              "A complete order including confirmation and cancellation"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Work out what you will spend in year one"
+      },
+      {
+        "text": "Suppose a developer quotes NPR 25,000 for design and development. You allow NPR 5,000 for hosting and domain expenses, NPR 6,000 for photography and NPR 1,000 a month for support. Your illustrative first-year total is **NPR 48,000** before any applicable taxes. If support is already included, remove that line for the months covered."
+      },
+      {
+        "text": "Ask for a second-year estimate too. A low introductory hosting price can change at renewal, and a paid theme or booking service may have its own subscription."
+      },
+      {
+        "heading": "Decide where custom development pays off"
+      },
+      {
+        "text": "Consider a banquet hall in Kalimati. If staff confirm every booking by phone, an inquiry form asking for event date, guest count and preferred time may be enough. Live availability adds work because staff bookings, cancellations and online requests must stay in sync."
+      },
+      {
+        "heading": "Send every developer the same brief"
+      },
+      {
+        "items": [
+          "We need these pages and these languages. Who supplies and uploads the copy?",
+          "Which accounts will we own, and can our staff edit prices?",
+          "Who tests the contact form on mobile and checks that messages arrive?",
+          "What does a change cost after launch, and how long are fixes covered?"
+        ]
+      },
+      {
+        "text": "Use the [website development guide for Nepal](/blog/website-development-in-nepal) to decide which pages earn their place. Then request separate prices for launch essentials and features you can postpone."
+      }
+    ]
   }
 ]
