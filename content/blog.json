@@ -826,5 +826,71 @@
         "text": "Before signing, request a handover checklist covering domain access, backups, source code rights, administrator accounts and export formats. A practical final test is whether a second developer could restore the site using the documentation provided."
       }
     ]
+  },
+  {
+    "slug": "generate-leads-facebook-instagram-ads",
+    "title": "How to Generate Leads Through Facebook and Instagram Ads",
+    "description": "Plan a Meta lead campaign from the first ad to the follow-up message, with sample copy, form questions and a booking scorecard.",
+    "author": "Pramik Maharjan",
+    "published": "2026-12-14",
+    "seoTitle": "How to Generate Leads Through Facebook and Instagram Ads",
+    "seoDescription": "Plan a Meta lead campaign from the first ad to the follow-up message, with sample copy, form questions and a booking scorecard.",
+    "body": [
+      {
+        "text": "A venue owner wants more site visits for a wedding hall in Kathmandu. “Contact us for details” may bring messages, but the team still needs to find out the event date and guest count before it can help. Design the campaign around that first useful conversation."
+      },
+      {
+        "heading": "1. Choose an offer the team can deliver"
+      },
+      {
+        "text": "Offer to check availability and share a package appropriate for the guest count. Show a real setup, the location and any important capacity limits. Here is sample copy you can adapt."
+      },
+      {
+        "text": "**Planning a wedding in Kathmandu?** See how our hall looks set up for a reception. Send your date and estimated guest count, and we’ll check availability and share a suitable menu package."
+      },
+      {
+        "heading": "2. Pick where the inquiry will arrive"
+      },
+      {
+        "text": "In Meta Ads Manager, start with the Leads objective and check which conversion locations your account offers. Match the destination to how your team works."
+      },
+      {
+        "items": [
+          "Instant form — useful when you need consistent answers and can assign someone to review submissions.",
+          "Messaging — useful when someone is available to answer questions during business hours.",
+          "Website — useful when people should see menus, photos or package details before requesting a visit."
+        ]
+      },
+      {
+        "text": "For a chat-based campaign, review [Meta’s guide to lead ads with messaging](https://www.facebook.com/business/tools/lead-ads-messaging/overview). Check that the connected Facebook or Instagram inbox reaches the right person."
+      },
+      {
+        "heading": "3. Ask only what you need for the next step"
+      },
+      {
+        "text": "For the venue, collect the preferred event date, approximate number of guests and a contact method. Allow an undecided date where possible. Explain how the team will use the details and provide a working privacy notice. Keep optional marketing permission separate from the booking inquiry."
+      },
+      {
+        "heading": "4. Test before spending"
+      },
+      {
+        "text": "Preview the ad in feed and vertical placements. Check that the location and offer remain readable. Send a clearly labeled test inquiry, confirm it reaches the correct inbox or lead tracker and check that the confirmation message explains what happens next."
+      },
+      {
+        "heading": "5. Follow up with a concrete answer"
+      },
+      {
+        "text": "If the date is available, try “Thanks for asking about 15 February for 150 guests. We have the afternoon open. Would you prefer the menu by message or a visit this weekend?” Use actual availability and give people room to decline."
+      },
+      {
+        "heading": "6. Count visits and bookings"
+      },
+      {
+        "text": "Suppose NPR 5,000 produces 25 leads, ten suitable inquiries, five venue visits and one deposit. That works out to NPR 200 per lead, NPR 500 per suitable inquiry and NPR 5,000 per booking. Check again after outstanding inquiries have had time to decide."
+      },
+      {
+        "text": "If inquiries are suitable but visits are rare, review the response time and invitation before changing the audience. For a simpler promotion, compare [boosting a post with using Ads Manager](/blog/boosting-vs-meta-ads)."
+      }
+    ]
   }
 ]
