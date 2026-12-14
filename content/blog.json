@@ -552,5 +552,79 @@
         "text": "Before spending, write down what a successful outcome looks like and how you will count it. That decision makes the setup much easier."
       }
     ]
+  },
+  {
+    "slug": "small-business-seo-nepal",
+    "title": "Best SEO Strategies for Small Businesses in Nepal",
+    "description": "Improve your local visibility with accurate Google Business Profile details, useful service pages and a simple monthly search review.",
+    "author": "Pramik Maharjan",
+    "published": "2026-12-14",
+    "seoTitle": "Best SEO Strategies for Small Businesses in Nepal",
+    "seoDescription": "Improve your local visibility with accurate Google Business Profile details, useful service pages and a simple monthly search review.",
+    "body": [
+      {
+        "text": "A person searching “banquet hall in Kalimati for 200 guests” has already told you the location, service and capacity they need. Open your website and see whether they can confirm all three without calling. That is a useful first SEO audit."
+      },
+      {
+        "heading": "Get your map listing right"
+      },
+      {
+        "text": "[Google’s local ranking guidance](https://support.google.com/business/answer/7091?hl=en) identifies relevance, distance and prominence as key factors. You cannot move your shop closer to every searcher. You can make it easier to understand what you offer and where customers can find you."
+      },
+      {
+        "items": [
+          "Use the business name customers see on your sign and choose an accurate primary category.",
+          "Check the map pin, phone number, weekly hours and holiday changes.",
+          "Add recent photos of the entrance, interior and services.",
+          "Invite customers to leave honest reviews and respond to specific comments."
+        ]
+      },
+      {
+        "heading": "Build pages around decisions customers make"
+      },
+      {
+        "text": "A banquet hall can give weddings and corporate events separate pages if the layouts, equipment, menus and booking questions differ. Show seated capacity, parking, catering options and a sample schedule. Include photographs of the actual setup with permission."
+      },
+      {
+        "text": "Avoid copying one page and replacing Kalimati with a dozen neighborhood names. A location page earns its place when it contains useful local details such as directions, service limits or a project completed there."
+      },
+      {
+        "heading": "Use language from real inquiries"
+      },
+      {
+        "text": "Ask staff how callers describe your services in English, Nepali and Romanized Nepali. Work common phrases naturally into answers. If you publish a Nepali version, translate the important details too, including exclusions and booking instructions."
+      },
+      {
+        "heading": "Review search performance once a month"
+      },
+      {
+        "text": "Open the [Search Console performance report](https://support.google.com/webmasters/answer/7576553?hl=en) and compare the last 28 days with the previous period. Filter by a service page and read the queries that led to it."
+      },
+      {
+        "table": {
+          "headers": [
+            "What you see",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Relevant impressions with few clicks",
+              "Does the title explain the service and location?"
+            ],
+            [
+              "Clicks with few inquiries",
+              "Can mobile visitors see prices, proof and contact options?"
+            ],
+            [
+              "Many unrelated searches",
+              "Does the page make the service area and offer clear?"
+            ]
+          ]
+        }
+      },
+      {
+        "text": "Keep a dated record of changes. If bookings rise during wedding season, compare with the same season last year where possible before crediting a page edit."
+      }
+    ]
   }
 ]
